@@ -1,0 +1,72 @@
+{
+  "duplicates": 25,
+  "manual": 22,
+  "short_logged": 35,
+  "missing": 64,
+  "missing_by_agent": {
+    "MUT-Léa": 9,
+    "MUT-Chloé": 40,
+    "MUT-Inès": 7,
+    "MUT-Mehdi": 7,
+    "MUT-Yanis": 1
+  },
+  "shifted": 0,
+  "days": {},
+  "profiles": {
+    "MUT-Inès": {
+      "criteria": {
+        "accueil": 0.9024446960835544,
+        "identification": 0.8379435473524942,
+        "decouverte": 0.9483529848637988,
+        "reformulation": 0.3,
+        "solution": 0.8596476143572355,
+        "conclusion": 0.8302900900130369
+      },
+      "missing_log": 0.02
+    },
+    "MUT-Yanis": {
+      "criteria": {
+        "accueil": 0.9424348771253933,
+        "identification": 0.8311789042583103,
+        "decouverte": 0.9645858587150713,
+        "reformulation": 0.8703856160686614,
+        "solution": 0.9286733284054542,
+        "conclusion": 0.8873124600830856
+      },
+      "missing_log": 0.02
+    },
+    "MUT-Léa": {
+      "criteria": {
+        "accueil": 0.8613117359077435,
+        "identification": 0.8908019630270738,
+        "decouverte": 0.8875785118095398,
+        "reformulation": 0.8275818770183386,
+        "solution": 0.8230579134021905,
+        "conclusion": 0.8431085758482026
+      },
+      "missing_log": 0.02
+    },
+    "MUT-Mehdi": {
+      "criteria": {
+        "accueil": 0.8734243778614922,
+        "identification": 0.9602076823118801,
+        "decouverte": 0.878527979666473,
+        "reformulation": 0.8813444678330639,
+        "solution": 0.8289565555843766,
+        "conclusion": 0.9656293937708775
+      },
+      "missing_log": 0.02
+    },
+    "MUT-Chloé": {
+      "criteria": {
+        "accueil": 0.8633471661081051,
+        "identification": 0.8819930592671571,
+        "decouverte": 0.8668803009871506,
+        "reformulation": 0.8903891135546147,
+        "solution": 0.9317010644549789,
+        "conclusion": 0.3
+      },
+      "missing_log": 0.14
+    }
+  }
+}

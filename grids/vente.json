@@ -1,0 +1,12 @@
+{
+  "grid": "vente",
+  "label": "Grille d'écoute – vente",
+  "criteria": [
+    {"id": "accueil", "label": "Accueil", "description": "Le conseiller se présente et nomme la marque dès le début de l'appel.", "weight": 1},
+    {"id": "decouverte", "label": "Découverte", "description": "Le conseiller interroge le client sur sa situation (logement, consommation, contrat actuel).", "weight": 1},
+    {"id": "argumentation", "label": "Argumentation", "description": "Le conseiller présente une offre adaptée en la reliant à la situation du client.", "weight": 2},
+    {"id": "objection", "label": "Traitement des objections", "description": "Le conseiller répond à l'objection du client avec un argument, sans l'ignorer.", "weight": 1},
+    {"id": "closing", "label": "Proposition de souscription", "description": "Le conseiller propose explicitement de souscrire ou de passer à l'étape suivante.", "weight": 2},
+    {"id": "conclusion", "label": "Conclusion", "description": "Le conseiller récapitule ce qui a été convenu et prend congé poliment.", "weight": 1}
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "duplicates": 34,
+  "manual": 19,
+  "short_logged": 48,
+  "missing": 74,
+  "missing_by_agent": {
+    "VOL-Inès": 8,
+    "VOL-Lucas": 37,
+    "VOL-Mehdi": 4,
+    "VOL-Yanis": 4,
+    "VOL-Sarah": 9,
+    "VOL-Chloé": 2,
+    "VOL-Léa": 7,
+    "VOL-Rayan": 3
+  },
+  "shifted": 53,
+  "days": {},
+  "profiles": {
+    "VOL-Inès": {
+      "criteria": {
+        "accueil": 0.9245308070150531,
+        "decouverte": 0.8233579401201118,
+        "argumentation": 0.8573739639399177,
+        "objection": 0.8616516718049527,
+        "closing": 0.9640955109668917,
+        "conclusion": 0.8465129561235121
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Yanis": {
+      "criteria": {
+        "accueil": 0.8899382316848345,
+        "decouverte": 0.9469081262261647,
+        "argumentation": 0.8995184476896473,
+        "objection": 0.9223752692009458,
+        "closing": 0.9281883218275302,
+        "conclusion": 0.8978674708015816
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Léa": {
+      "criteria": {
+        "accueil": 0.8577936259226936,
+        "decouverte": 0.8343939208735931,
+        "argumentation": 0.8775883620340634,
+        "objection": 0.8867820787857041,
+        "closing": 0.89163759667707,
+        "conclusion": 0.9505106082911325
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Mehdi": {
+      "criteria": {
+        "accueil": 0.8476918385735266,
+        "decouverte": 0.8562336708378296,
+        "argumentation": 0.9681960998971805,
+        "objection": 0.3,
+        "closing": 0.954453188949058,
+        "conclusion": 0.9334051536932398
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Chloé": {
+      "criteria": {
+        "accueil": 0.928035546069102,
+        "decouverte": 0.9268683775683396,
+        "argumentation": 0.8264756450189372,
+        "objection": 0.9625264923191494,
+        "closing": 0.906217691909005,
+        "conclusion": 0.8633422218392216
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Rayan": {
+      "criteria": {
+        "accueil": 0.9180495416312751,
+        "decouverte": 0.8986051684807068,
+        "argumentation": 0.846349858097702,
+        "objection": 0.84580487594458,
+        "closing": 0.893160720499891,
+        "conclusion": 0.8409806502002873
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Sarah": {
+      "criteria": {
+        "accueil": 0.8384699893622961,
+        "decouverte": 0.844845634983958,
+        "argumentation": 0.873336039389392,
+        "objection": 0.9257431768150266,
+        "closing": 0.9403982168350261,
+        "conclusion": 0.8686348469442322
+      },
+      "missing_log": 0.02
+    },
+    "VOL-Lucas": {
+      "criteria": {
+        "accueil": 0.8568757376574764,
+        "decouverte": 0.8928873309280796,
+        "argumentation": 0.3,
+        "objection": 0.9258289422156316,
+        "closing": 0.921868052691025,
+        "conclusion": 0.8801324255970286
+      },
+      "missing_log": 0.14
+    }
+  }
+}

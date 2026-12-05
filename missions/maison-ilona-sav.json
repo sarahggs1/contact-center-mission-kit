@@ -1,0 +1,19 @@
+{
+  "mission_id": "maison-ilona-sav",
+  "client": "Maison Ilona (cosmétique, fictif)",
+  "metier": "service_client",
+  "team_leader": "TL-Nadia",
+  "timezone": "Europe/Paris",
+  "telephony_timezone": "UTC",
+  "contract_min_talk_sec": 15,
+  "service_hours": [9, 21],
+  "agents": 6,
+  "calls_per_day": 160,
+  "grid": "service_client",
+  "kpis": {
+    "taux_decroche": {"label": "Taux de décroché", "target": 0.92, "direction": "min"},
+    "dmt_sec": {"label": "Durée moyenne de traitement", "target": 330, "direction": "max"},
+    "taux_resolution": {"label": "Résolution au premier contact", "target": 0.80, "direction": "min"},
+    "qualite": {"label": "Note qualité (grille d'écoute)", "target": 0.80, "direction": "min"}
+  }
+}

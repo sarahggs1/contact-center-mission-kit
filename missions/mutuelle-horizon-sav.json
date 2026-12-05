@@ -1,0 +1,19 @@
+{
+  "mission_id": "mutuelle-horizon-sav",
+  "client": "Mutuelle Horizon (santé, fictif)",
+  "metier": "service_client",
+  "team_leader": "TL-Sophie",
+  "timezone": "Europe/Paris",
+  "telephony_timezone": "UTC",
+  "contract_min_talk_sec": 10,
+  "service_hours": [8, 20],
+  "agents": 5,
+  "calls_per_day": 120,
+  "grid": "service_client",
+  "kpis": {
+    "taux_decroche": {"label": "Taux de décroché", "target": 0.95, "direction": "min"},
+    "dmt_sec": {"label": "Durée moyenne de traitement", "target": 360, "direction": "max"},
+    "taux_resolution": {"label": "Résolution au premier contact", "target": 0.75, "direction": "min"},
+    "qualite": {"label": "Note qualité (grille d'écoute)", "target": 0.80, "direction": "min"}
+  }
+}

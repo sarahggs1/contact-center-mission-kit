@@ -1,0 +1,84 @@
+{
+  "duplicates": 32,
+  "manual": 18,
+  "short_logged": 30,
+  "missing": 73,
+  "missing_by_agent": {
+    "MAI-Léa": 52,
+    "MAI-Inès": 5,
+    "MAI-Yanis": 7,
+    "MAI-Rayan": 2,
+    "MAI-Mehdi": 5,
+    "MAI-Chloé": 2
+  },
+  "shifted": 0,
+  "days": {},
+  "profiles": {
+    "MAI-Inès": {
+      "criteria": {
+        "accueil": 0.900124396482252,
+        "identification": 0.9194704557512636,
+        "decouverte": 0.9444936369918037,
+        "reformulation": 0.9468688408334356,
+        "solution": 0.8452900805564645,
+        "conclusion": 0.9305330260278974
+      },
+      "missing_log": 0.02
+    },
+    "MAI-Yanis": {
+      "criteria": {
+        "accueil": 0.8975855887688483,
+        "identification": 0.8685902643265876,
+        "decouverte": 0.9088083852779333,
+        "reformulation": 0.9535964839322629,
+        "solution": 0.8254092797368959,
+        "conclusion": 0.8611167607339916
+      },
+      "missing_log": 0.02
+    },
+    "MAI-Léa": {
+      "criteria": {
+        "accueil": 0.884428900130623,
+        "identification": 0.8629767370550908,
+        "decouverte": 0.9608914906699638,
+        "reformulation": 0.9504083333873321,
+        "solution": 0.8348135071330397,
+        "conclusion": 0.9625610276562437
+      },
+      "missing_log": 0.14
+    },
+    "MAI-Mehdi": {
+      "criteria": {
+        "accueil": 0.8541744775806014,
+        "identification": 0.9066793439812456,
+        "decouverte": 0.9389981748329992,
+        "reformulation": 0.8388192702566241,
+        "solution": 0.8839088602155223,
+        "conclusion": 0.8314033354636544
+      },
+      "missing_log": 0.02
+    },
+    "MAI-Chloé": {
+      "criteria": {
+        "accueil": 0.8866947111307072,
+        "identification": 0.8846368573838712,
+        "decouverte": 0.9207683826131088,
+        "reformulation": 0.9259283890523847,
+        "solution": 0.3,
+        "conclusion": 0.9316284374286898
+      },
+      "missing_log": 0.02
+    },
+    "MAI-Rayan": {
+      "criteria": {
+        "accueil": 0.8231309580513988,
+        "identification": 0.8542265353720897,
+        "decouverte": 0.8401942831047977,
+        "reformulation": 0.8670922860557754,
+        "solution": 0.8462142733615234,
+        "conclusion": 0.3
+      },
+      "missing_log": 0.02
+    }
+  }
+}

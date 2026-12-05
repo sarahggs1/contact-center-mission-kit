@@ -1,0 +1,19 @@
+{
+  "mission_id": "volta-energie-vente",
+  "client": "Volta Énergie (fournisseur d'énergie, fictif)",
+  "metier": "vente",
+  "team_leader": "TL-Karim",
+  "timezone": "Europe/Paris",
+  "telephony_timezone": "UTC",
+  "contract_min_talk_sec": 20,
+  "service_hours": [9, 24],
+  "agents": 8,
+  "calls_per_day": 220,
+  "grid": "vente",
+  "kpis": {
+    "taux_decroche": {"label": "Taux de décroché", "target": 0.90, "direction": "min"},
+    "dmt_sec": {"label": "Durée moyenne de traitement", "target": 480, "direction": "max"},
+    "taux_conversion": {"label": "Taux de conversion", "target": 0.18, "direction": "min"},
+    "qualite": {"label": "Note qualité (grille d'écoute)", "target": 0.75, "direction": "min"}
+  }
+}

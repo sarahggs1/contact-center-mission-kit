@@ -1,0 +1,12 @@
+{
+  "grid": "service_client",
+  "label": "Grille d'écoute – service client",
+  "criteria": [
+    {"id": "accueil", "label": "Accueil", "description": "Le conseiller se présente et nomme la marque dès le début de l'appel.", "weight": 1},
+    {"id": "identification", "label": "Identification", "description": "Le conseiller vérifie l'identité du client (numéro client, nom ou e-mail) avant de traiter la demande.", "weight": 1},
+    {"id": "decouverte", "label": "Découverte du besoin", "description": "Le conseiller pose au moins une question ouverte pour comprendre la demande.", "weight": 1},
+    {"id": "reformulation", "label": "Reformulation", "description": "Le conseiller reformule la demande du client pour vérifier qu'il l'a bien comprise.", "weight": 1},
+    {"id": "solution", "label": "Solution", "description": "Le conseiller apporte une solution concrète ou un délai précis.", "weight": 2},
+    {"id": "conclusion", "label": "Conclusion", "description": "Le conseiller vérifie qu'il n'y a pas d'autre demande et prend congé poliment.", "weight": 1}
+  ]
+}
